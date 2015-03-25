@@ -5,7 +5,8 @@ This is a page to think through goals for the 1.0 release on the site for Blooms
 * Redo site content architecture and reduce total number of about pages.
 * Redo site front page content and layout.
 * Remove slideshow tour and replace with a better option.
-* Redo entire site theme; considering divorcing from Bootstrap CDN dependency, 
+* Script annotation range replacements so can rip out Neat Scrollbar
+* Redo entire site theme; considering divorcing from Bootstrap CDN dependency
   * Accessibility improvements: 200% zoom allowed on book pages, simplified book page features, options to increase text, options to change font, options to switch text/background contrasts
   * Redo book page to solve framey sidebar issues (perhaps look back into modals—accessibility? better way to see all/multiple annotations on a given highlight)
   * Alongside accessibility 200% allowance, design and test site for tablet use (touch plugin, sidebar drawers)
