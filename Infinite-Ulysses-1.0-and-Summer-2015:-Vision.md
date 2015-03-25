@@ -2,6 +2,7 @@ This is a page to think through goals for the 1.0 release on the site for Blooms
 
 # For Bloomsday
 **Overarching goals: tablet use, accessibility features and design, refinement of customization options, general design refinement.**
+* New 3-minute vide on site features
 * Redo site content architecture and reduce total number of about pages.
 * Redo site front page content and layout.
 * Remove slideshow tour and replace with a better option.
